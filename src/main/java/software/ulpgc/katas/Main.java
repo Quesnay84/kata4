@@ -5,8 +5,8 @@ import io.javalin.Javalin;
 import io.javalin.config.JavalinConfig;
 import io.javalin.http.Context;
 import software.ulpgc.katas.domain.InvalidRequestException;
-import software.ulpgc.katas.infraestructure.adapters.ContextInput;
-import software.ulpgc.katas.infraestructure.adapters.GsonSeriesSerializer;
+import software.ulpgc.katas.infrastructure.adapters.ContextInput;
+import software.ulpgc.katas.infrastructure.adapters.GsonSeriesSerializer;
 import software.ulpgc.katas.ports.Output;
 import software.ulpgc.katas.usecases.CalculatePrimeSeriesUseCase;
 

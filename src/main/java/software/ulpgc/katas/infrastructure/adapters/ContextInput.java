@@ -1,4 +1,4 @@
-package software.ulpgc.katas.infraestructure.adapters;
+package software.ulpgc.katas.infrastructure.adapters;
 
 import io.javalin.http.Context;
 import software.ulpgc.katas.domain.InvalidRequestException;

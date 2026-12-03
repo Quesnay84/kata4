@@ -1,6 +1,5 @@
-package software.ulpgc.katas.infraestructure.adapters;
+package software.ulpgc.katas.infrastructure.adapters;
 
-import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import software.ulpgc.katas.domain.Series;
 import software.ulpgc.katas.ports.SeriesSerializer;
