@@ -40,7 +40,7 @@ public class CalculatePrimeSeriesUseCaseTest {
     }
 
     private String primes(int n) {
-        return new CalculatePrimeSeriesUseCase(plainSerializer()).initiate(inputOf(n)).result();
+        return new CalculatePrimeSeriesUseCase(plainSerializer()).execute(inputOf(n)).result();
     }
 
     private SeriesSerializer plainSerializer() {
